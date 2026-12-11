@@ -1,0 +1,68 @@
+﻿python : C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: 
+Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.10.0. This might lead to breaking code or 
+invalid results. Use at your own risk. For more info please refer to:
+At line:1 char:72
++ ... Out-Null; (& { python ".\src\test_image.py" ".\data\demo.jpg"; python ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\SAJJAD...lease refer to::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator LinearSVC from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid results. 
+Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator _SigmoidCalibration from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid 
+results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator CalibratedClassifierCV from version 1.6.1 when using version 1.10.0. This might lead to breaking code or 
+invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid 
+results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+[ WARN:0@5.946] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+Image: demo.jpg (412x550) | Detected faces: 1
+Liveness score: 0.0026 | Threshold: 0.6970 | Live pass: False
+python : C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: 
+Trying to unpickle estimator StandardScaler from version 1.6.1 when using version 1.10.0. This might lead to breaking code or 
+invalid results. Use at your own risk. For more info please refer to:
+At line:1 char:120
++ ... \demo.jpg"; python ".\src\test_image.py" ".\data\collect19.jpg" }) 2> ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\SAJJAD...lease refer to::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator LinearSVC from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid results. 
+Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator _SigmoidCalibration from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid 
+results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator CalibratedClassifierCV from version 1.6.1 when using version 1.10.0. This might lead to breaking code or 
+invalid results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+C:\Users\SAJJAD\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\base.py:525: InconsistentVersionWarning: Trying 
+to unpickle estimator LogisticRegression from version 1.6.1 when using version 1.10.0. This might lead to breaking code or invalid 
+results. Use at your own risk. For more info please refer to:
+https://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations
+  warnings.warn(
+[ WARN:0@5.893] global net_impl_backend.cpp:388 setPreferableTarget Targets are not supported by the new graph engine for now
+Image: collect19.jpg (1463x1951) | Detected faces: 1
+Liveness score: 0.9966 | Threshold: 0.6970 | Live pass: True
